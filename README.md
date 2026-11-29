@@ -10,6 +10,7 @@
 
 | Name | Description |
 | --- | --- |
+| [Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor) | Maintainer-published comparison of model-generated whiteboard explanations and diagrams, with recorded replays and explicit evaluation limitations. |
 | [Artificial Analysis](https://artificialanalysis.ai/) | An independent site that compares AI models and API providers across quality, price, output speed, and latency. Also offers a proprietary intelligence index and hallucination rate evaluation. |
 | [LLM Stats](https://llm-stats.com/) | A platform that compares 289+ AI models on benchmark performance, pricing, and throughput using independent, reproducible methods. Covers language models as well as image, video, and audio generation. |
 | [Scale Labs Leaderboard](https://labs.scale.com/leaderboard) | Scale's AI model evaluation platform aggregating expert-driven benchmarks across multiple categories including agentic capabilities, frontier reasoning, and safety (SWE-Bench Pro, Humanity's Last Exam, etc.). |
