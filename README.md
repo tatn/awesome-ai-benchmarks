@@ -39,6 +39,7 @@
 | Name | Description |
 | --- | --- |
 | [Terminal-Bench](https://www.tbench.ai/) | A benchmark evaluating AI agents' terminal operation capabilities by success rate across tasks spanning software development, ML, security, and data science. |
+| [Bench-DoReMi](https://ryanchen20071105-dotcom.github.io/bench-doremi/) | A benchmark and leaderboard evaluating whether LLM agents can repair faulty image, text and tabular models by editing their weights without gradients, scored on hidden test sets. |
 
 ## Math & Reasoning
 
