@@ -39,6 +39,7 @@
 | Name | Description |
 | --- | --- |
 | [Terminal-Bench](https://www.tbench.ai/) | A benchmark evaluating AI agents' terminal operation capabilities by success rate across tasks spanning software development, ML, security, and data science. |
+| [ClawBench](https://github.com/TIGER-AI-Lab/ClawBench) | An open-source benchmark for browser agents on 153 V1 and 130 V2 live-website tasks, with Docker-isolated runs, multiple agent harnesses, and five-layer replay traces. |
 
 ## Math & Reasoning
 
