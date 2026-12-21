@@ -39,6 +39,7 @@
 | Name | Description |
 | --- | --- |
 | [Terminal-Bench](https://www.tbench.ai/) | A benchmark evaluating AI agents' terminal operation capabilities by success rate across tasks spanning software development, ML, security, and data science. |
+| [Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent) | Scripted tutor-agent benchmark for confirmation, restricted actions and source quoting; maintainer-authored cases and code judging, with a no-network mock runner. |
 
 ## Math & Reasoning
 
