@@ -11,6 +11,7 @@
 | Name | Description |
 | --- | --- |
 | [Artificial Analysis](https://artificialanalysis.ai/) | An independent site that compares AI models and API providers across quality, price, output speed, and latency. Also offers a proprietary intelligence index and hallucination rate evaluation. |
+| [AI Model Index](https://aimodelsindex.com/) | Source-backed AI model rankings and comparisons with benchmark evidence, coverage, confidence, and transparent scoring methods. |
 | [LLM Stats](https://llm-stats.com/) | A platform that compares 289+ AI models on benchmark performance, pricing, and throughput using independent, reproducible methods. Covers language models as well as image, video, and audio generation. |
 | [Scale Labs Leaderboard](https://labs.scale.com/leaderboard) | Scale's AI model evaluation platform aggregating expert-driven benchmarks across multiple categories including agentic capabilities, frontier reasoning, and safety (SWE-Bench Pro, Humanity's Last Exam, etc.). |
 | [Vellum LLM Leaderboard](https://www.vellum.ai/llm-leaderboard) | A leaderboard comparing leading LLMs across public benchmarks such as GPQA Diamond, AIME, SWE-Bench Verified, and ARC-AGI, along with throughput and cost efficiency. |
