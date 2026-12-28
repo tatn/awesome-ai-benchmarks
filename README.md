@@ -33,6 +33,7 @@
 | [FrontierCode](https://cognition.com/frontiercode) | Cognition's leaderboard evaluates coding agents on realistic tasks written by open-source maintainers. It measures whether a proposed change is mergeable, considering correctness, tests, scope, style, and repository standards through tests, rubrics, and other verifiers. |
 | [CursorBench](https://cursor.com/ja/cursorbench) | Cursor's leaderboard evaluates coding agents on ambiguous, multi-file development tasks drawn from real Cursor sessions. It compares task scores alongside cost, token usage, and steps. |
 | [Convex LLM Leaderboard](https://www.convex.dev/llm-leaderboard/with-guidelines) | A leaderboard evaluating code generation quality for the Convex platform. Compares performance with and without guidelines, measuring the impact of prompt design in practice. |
+| [SafeSight Fresh Bug-Fix](https://huggingface.co/spaces/safesightanalytics/safesight-fresh-bugfix-leaderboard) | A monthly coding-agent leaderboard from Safe Sight Analytics that adds real bug fixes merged shortly before each release, graded with held-out tests. |
 
 ## AI Agents
 
