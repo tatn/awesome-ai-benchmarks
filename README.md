@@ -39,6 +39,7 @@
 | Name | Description |
 | --- | --- |
 | [Terminal-Bench](https://www.tbench.ai/) | A benchmark evaluating AI agents' terminal operation capabilities by success rate across tasks spanning software development, ML, security, and data science. |
+| [AP-IQ](https://github.com/Artificial-Persona/ap-iq) | Open (MIT) benchmark measuring how well models use portable MCP context (instructions, memory, files, skills, and tools) — scored like golf on right tool, right time, fewest tries. Results at [artificialpersona.org/bench](https://artificialpersona.org/bench). |
 
 ## Math & Reasoning
 
